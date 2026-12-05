@@ -1,0 +1,8 @@
+*.o
+*.out
+*.exe
+*.class
+.env
+.vscode/
+.idea/
+.DS_Store
